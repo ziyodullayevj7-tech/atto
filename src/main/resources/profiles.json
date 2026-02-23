@@ -1,0 +1,42 @@
+[
+  {
+    "createdDateTime": "2026-02-13T19:05:44.032408700",
+    "id": 2,
+    "name": "azizbek",
+    "surname": "abdimuratov",
+    "phone": "+998917727720",
+    "password": "2332",
+    "status": "ACTIVE",
+    "chatId": 8389245050
+  },
+  {
+    "createdDateTime": "2026-02-13T20:07:30.172082100",
+    "id": 3,
+    "name": "Jahongir",
+    "surname": "Ziyodullayev",
+    "phone": "+998935224774",
+    "password": "1221",
+    "status": "ACTIVE",
+    "chatId": 1043114714
+  },
+  {
+    "createdDateTime": "2026-02-17T13:14:58.122315100",
+    "id": 4,
+    "name": "faxriddin",
+    "surname": "saxlaev",
+    "phone": "+998880070447",
+    "password": "3443",
+    "status": "ACTIVE",
+    "chatId": 5673253043
+  },
+  {
+    "createdDateTime": "2026-02-17T13:52:25.262262",
+    "id": 5,
+    "name": "Diyor",
+    "surname": "Ubaydullayev",
+    "phone": "+998932217007",
+    "password": "4554",
+    "status": "ACTIVE",
+    "chatId": 5842976764
+  }
+]

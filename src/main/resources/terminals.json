@@ -1,0 +1,36 @@
+[
+  {
+    "createdDateTime": "2026-02-17T17:25:01.649609500",
+    "id": 1,
+    "code": "5",
+    "status": "ACTIVE",
+    "address": "Yunusobod",
+    "creator": {
+      "createdDateTime": "2026-02-13T20:07:30.172082100",
+      "id": 3,
+      "name": "Jahongir",
+      "surname": "Ziyodullayev",
+      "phone": "+998935224774",
+      "password": "1221",
+      "status": "ACTIVE",
+      "chatId": 1043114714
+    }
+  },
+  {
+    "createdDateTime": "2026-02-17T17:25:37.219502600",
+    "id": 2,
+    "code": "6",
+    "status": "FROZEN",
+    "address": "Yashnobod",
+    "creator": {
+      "createdDateTime": "2026-02-13T20:07:30.172082100",
+      "id": 3,
+      "name": "Jahongir",
+      "surname": "Ziyodullayev",
+      "phone": "+998935224774",
+      "password": "1221",
+      "status": "ACTIVE",
+      "chatId": 1043114714
+    }
+  }
+]
